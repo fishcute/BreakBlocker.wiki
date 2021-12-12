@@ -18,6 +18,8 @@ _Removing every other block in a floor design_
 
 ![Clearing grass](https://github.com/fishcute/BreakBlocker/blob/main/images/breakblockerdemo3.gif)
 
+***
+
 **Scroll down to view the pages, or click on one of these links:**
 
 [Configuration](https://github.com/fishcute/BreakBlocker/wiki#configuration)
