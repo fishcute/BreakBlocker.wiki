@@ -4,11 +4,19 @@ BreakBlocker is a relatively simple, and customizable mod. This wiki will go thr
 
 **This mod is not 100% reliable in creative mode yet!**
 
-Below shows an example of using BreakBlocker.
+Below shows some examples of BreakBlocker's possible usages.
 
 _Instant mining an amethyst geode with budding amethyst and calcite mining disabled_
 
 ![Mining a geode](https://github.com/fishcute/BreakBlocker/blob/main/images/breakblockerdemo.gif)
+
+_Clearing grass very efficiently_
+
+![Clearing grass](https://github.com/fishcute/BreakBlocker/blob/main/images/breakblockerdemo2.gif)
+
+_Removing every other block in a floor design_
+
+![Clearing grass](https://github.com/fishcute/BreakBlocker/blob/main/images/breakblockerdemo3.gif)
 
 **Scroll down to view the pages, or click on one of these links:**
 
