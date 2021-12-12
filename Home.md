@@ -4,7 +4,7 @@ BreakBlocker is a relatively simple, and customizable mod. This wiki will go thr
 
 Below shows an example of using BreakBlocker:
 
-_Mining an amethyst geode with budding amethyst and calcite mining disabled_
+_Instant mining an amethyst geode with budding amethyst and calcite mining disabled_
 
 ![Mining a geode](https://github.com/fishcute/BreakBlocker/blob/main/images/breakblockerdemo.gif)
 
