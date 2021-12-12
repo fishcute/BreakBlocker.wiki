@@ -2,11 +2,19 @@
 
 BreakBlocker is a relatively simple, and customizable mod. This wiki will go through how to use and customize this mod.
 
+Scroll down to view the pages, or click on one of these links:
+
+[Configuration](https://github.com/fishcute/BreakBlocker/wiki#configuration)
+
+[Commands](https://github.com/fishcute/BreakBlocker/wiki#commands)
+
+[Key Binds](https://github.com/fishcute/BreakBlocker/wiki#keybinds)
+
 ***
 
 ## Configuration
 
-This is where most of this mod's features can be changed. Below will go through the functions of the config
+This is where most of this mod's features can be changed. The configuration should be named `blockblocker_config.json`. Below will go through the functions of the config:
 
 **playMiningAnimation**: Show the default block mining animation on a disabled block (Hand swinging, breaking particles).
 
