@@ -66,6 +66,12 @@ Default: `true`
 
 Default: `1.0`, `0.0`, `0.0`, `1.0`
 
+**cooldownAfterMiningDisabledBlock**: The cooldown of when you can break another block after attempting to mine a disabled block. Any values below 3 will break the mod's main function.
+Example: If you set this value to 20, you will not be able to mine another block for a second after attempting to mine a disabled block. Higher values are usually more reliable. There is no cap to what this value can be, so be careful.
+**Only change this value if you really need to, the default value works in pretty much all cases.**
+
+Default: `3`
+
 ***
 
 ## Commands
