@@ -2,6 +2,8 @@
 
 BreakBlocker is a relatively simple, and customizable mod. This wiki will go through how to use and customize this mod.
 
+![](https://i.imgur.com/OxZMUp0.gif)
+
 Scroll down to view the pages, or click on one of these links:
 
 [Configuration](https://github.com/fishcute/BreakBlocker/wiki#configuration)
