@@ -73,3 +73,17 @@ The base command is `breakblocker`, all entries below are followed by this.
 **clear**: Clears all entries in the disabled blocks list
 
 **help**: Shows available commands
+
+***
+
+## Keybinds
+
+All keybinds can be found in the **BreakBlocker** section
+
+**Disable/Enable Block**: Disables/Enables the breaking of the block you are looking at.
+
+Default key: `Grave/Accent`
+
+**Toggle Mod**: Disables/Enables the mod. Same function as the **disable** command.
+
+Default key: `Z`
