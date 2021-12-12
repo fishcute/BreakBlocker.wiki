@@ -6,6 +6,8 @@ BreakBlocker is a relatively simple, and customizable mod. This wiki will go thr
 
 **Scroll down to view the pages, or click on one of these links:**
 
+[Examples](https://github.com/fishcute/BreakBlocker/wiki#examples)
+
 [Configuration](https://github.com/fishcute/BreakBlocker/wiki#configuration)
 
 [Commands](https://github.com/fishcute/BreakBlocker/wiki#commands)
