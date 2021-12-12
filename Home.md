@@ -1,0 +1,57 @@
+# BreakBlocker Wiki
+
+BreakBlocker is a relatively simple, and customizable mod. This wiki will go through how to use and customize this mod.
+
+## Configuration
+
+This is where most of this mod's features can be changed. Below will go through the functions of the config
+
+**playMiningAnimation**: Show the default block mining animation on a disabled block (Hand swinging, breaking particles).
+
+Default: `true`
+
+**indicatorType**: Indicator for when your crosshair is over a disabled block. Below is a list of possible options:
+
+- `icon`: Shows an icon
+- `crosshair`: Recolors your crosshair
+- `none`: Shows no indicator
+
+Default: `icon`
+
+**icon{X,Y}**: Changes the X and Y value of the icon on the screen (Only if **indicatorType** is set to `icon`).
+
+Default: `-4`, `8`
+
+**iconSize**: Changes the size of the icon on the screen (Only if **indicatorType** is set to `icon`).
+
+Default: `9`
+
+**iconType**: Changes the texture of the icon (Only if **indicatorType** is set to `icon`) Below is a list of possible options:
+
+- `star`: Default icon. Star shaped.
+- `red_x`: A detailed red X. Can look weird when crosshair is over some colors.
+- `x`: A simple X.
+- `pickaxe`: Pickaxe symbol.
+- `alert`: Solid circle with an exclamation mark. Has the best visibility out of all the other icons.
+
+Default: `star`
+
+**disabledBlocks**: A list of disabled blocks. Can be changed in-game easily. 
+
+Entry format examples:
+
+- `cobblestone`
+- `weathered_cut_copper_stairs`
+- `diorite`
+
+This list will accept any string value. If the entry is invalid, it will be ignored. Takes in block ids, which can be viewed with advanced tooltips.
+
+Empty by default
+
+**blackListBlocks**: Determines if the **disabledBlocks** list will be a blacklist or a whitelist. If the value is set to `false`, any block not on the disabled blocks list will be unmineable, and blocks on the list will be mineable.
+
+Default: `true`
+
+**crosshair{Red,Green,Blue,Alpha}**: Changes the rgba color values of the crosshair (Only if **indicatorType** is set to `crosshair`).
+
+Default: `1.0`, `0.0`, `0.0`, `1.0`
