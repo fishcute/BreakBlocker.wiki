@@ -1,6 +1,8 @@
 # BreakBlocker Wiki
 
-BreakBlocker is a relatively simple, and customizable mod. This wiki will go through how to use and customize this mod.
+BreakBlocker is a relatively simple, and customizable mod. This wiki will go through how to use and customize this mod. 
+
+**This mod is not 100% reliable in creative mode yet!**
 
 Below shows an example of using BreakBlocker.
 
@@ -107,3 +109,5 @@ Default key: `Grave/Accent`
 **Toggle Mod**: Disables/Enables the mod. Same function as the **disable** command.
 
 Default key: `Z`
+
+***
