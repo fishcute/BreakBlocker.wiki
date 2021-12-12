@@ -4,6 +4,18 @@ BreakBlocker is a relatively simple, and customizable mod. This wiki will go thr
 
 **This mod is not 100% reliable in creative mode yet!**
 
+**Scroll down to view the pages, or click on one of these links:**
+
+[Configuration](https://github.com/fishcute/BreakBlocker/wiki#configuration)
+
+[Commands](https://github.com/fishcute/BreakBlocker/wiki#commands)
+
+[Key Binds](https://github.com/fishcute/BreakBlocker/wiki#keybinds)
+
+***
+
+# Examples
+
 Below shows some examples of BreakBlocker's possible usages.
 
 _Mining out a geode_
@@ -17,16 +29,6 @@ _Clearing grass very efficiently_
 _Removing every other block in a floor design_
 
 ![Clearing grass](https://github.com/fishcute/BreakBlocker/blob/main/images/breakblockerdemo3.gif)
-
-***
-
-**Scroll down to view the pages, or click on one of these links:**
-
-[Configuration](https://github.com/fishcute/BreakBlocker/wiki#configuration)
-
-[Commands](https://github.com/fishcute/BreakBlocker/wiki#commands)
-
-[Key Binds](https://github.com/fishcute/BreakBlocker/wiki#keybinds)
 
 ***
 
