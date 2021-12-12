@@ -2,6 +2,8 @@
 
 BreakBlocker is a relatively simple, and customizable mod. This wiki will go through how to use and customize this mod.
 
+***
+
 ## Configuration
 
 This is where most of this mod's features can be changed. Below will go through the functions of the config
@@ -55,3 +57,19 @@ Default: `true`
 **crosshair{Red,Green,Blue,Alpha}**: Changes the rgba color values of the crosshair (Only if **indicatorType** is set to `crosshair`).
 
 Default: `1.0`, `0.0`, `0.0`, `1.0`
+
+***
+
+## Commands
+
+The base command is `breakblocker`, all entries below are followed by this.
+
+**list**: Lists all disabled blocks.
+
+**toggle (Block ID)**: Disables/enables a specific block.
+
+**disable**: Disables/enables the mod.
+
+**clear**: Clears all entries in the disabled blocks list
+
+**help**: Shows available commands
