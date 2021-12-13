@@ -48,7 +48,7 @@ Default: `true`
 
 ![icon](https://i.imgur.com/qUtsZWZ.png)
 
-- `crosshair`: Recolors your crosshair. Note: If you have a mod that changes your crosshair, it is not recommended to use this indicator.
+- `crosshair`: Recolors your crosshair. Note: If you have a mod that changes your crosshair in some way, it is not recommended to use this indicator.
 
 ![crosshair](https://i.imgur.com/cGtA5Qh.png)
 
