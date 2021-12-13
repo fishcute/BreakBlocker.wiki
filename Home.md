@@ -45,8 +45,20 @@ Default: `true`
 **indicatorType**: Indicator for when your crosshair is over a disabled block. Below is a list of possible options:
 
 - `icon`: Shows an icon.
+
+![icon](https://i.imgur.com/qUtsZWZ.png)
+
 - `crosshair`: Recolors your crosshair. Note: If you have a mod that changes your crosshair, it is not recommended to use this indicator.
+
+![crosshair](https://i.imgur.com/cGtA5Qh.png)
+
+- `outline`: Recolors the outline of blocks
+
+![outline](https://i.imgur.com/JDll5W7.png)
+
 - `none`: Shows no indicator.
+
+![none](https://i.imgur.com/i1f7e1f.png)
 
 Default: `icon`
 
@@ -61,10 +73,24 @@ Default: `9`
 **iconType**: Changes the texture of the icon (Only if **indicatorType** is set to `icon`) Below is a list of possible options:
 
 - `star`: Default icon. Star shaped.
+
+![star](https://i.imgur.com/PjvJrSq.png)
+
 - `red_x`: A detailed red X. Can look weird when crosshair is over some colors.
+
+![red_x](https://i.imgur.com/XtoGVMc.png)
+
 - `x`: A simple X.
+
+![x](https://i.imgur.com/LTdTLrF.png)
+
 - `pickaxe`: Pickaxe symbol.
+
+![pickaxe](https://i.imgur.com/ZAUtK7J.png)
+
 - `alert`: Solid circle with an exclamation mark. Has the best visibility out of all the other icons.
+
+![alert](https://i.imgur.com/BWHyR2s.png)
 
 Default: `star`
 
