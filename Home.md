@@ -44,9 +44,9 @@ Default: `true`
 
 **indicatorType**: Indicator for when your crosshair is over a disabled block. Below is a list of possible options:
 
-- `icon`: Shows an icon
-- `crosshair`: Recolors your crosshair
-- `none`: Shows no indicator
+- `icon`: Shows an icon.
+- `crosshair`: Recolors your crosshair. Note: If you have a mod that changes your crosshair, it is not recommended to use this indicator.
+- `none`: Shows no indicator.
 
 Default: `icon`
 
