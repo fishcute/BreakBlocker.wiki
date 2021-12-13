@@ -110,7 +110,7 @@ Empty by default
 
 Default: `true`
 
-**crosshair{Red,Green,Blue,Alpha}**: Changes the rgba color values of the crosshair (Only if **indicatorType** is set to `crosshair`).
+**crosshair{Red,Green,Blue,Alpha}**: Changes the rgba color values of the crosshair if **indicatorType** is set to `crosshair`. If **indicatorType** is set to `outline`, the outline will use these colors instead.
 
 Default: `1.0`, `0.0`, `0.0`, `1.0`
 
