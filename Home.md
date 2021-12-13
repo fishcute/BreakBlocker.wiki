@@ -36,7 +36,7 @@ _Removing every other block in a floor design_
 
 ## Configuration
 
-This is where most of this mod's features can be changed. The configuration should be named `blockblocker_config.json`. Below will go through the functions of the config:
+This is where most of this mod's features can be changed. The configuration should be named `breakblocker_config.json`. Below will go through the functions of the config:
 
 **playMiningAnimation**: Show the default block mining animation on a disabled block (Hand swinging, breaking particles).
 
