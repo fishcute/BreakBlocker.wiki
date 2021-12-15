@@ -151,3 +151,11 @@ Default key: `Grave/Accent`
 Default key: `Z`
 
 ***
+
+## Upcoming features
+
+These are some features that may or may not be added in the future.
+
+- Blocking entity hits
+- Ability to disable blocked list modification
+- Update config name to `breakblocker_config`
