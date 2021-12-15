@@ -156,8 +156,9 @@ Default key: `Z`
 
 ## Upcoming features
 
-These are some features that may or may not be added in the future.
+These are some features that may or may not be added in the future. Some of these are just things I need to do.
 
 - Blocking entity hits
 - Ability to disable blocked list modification
 - Update config name to `breakblocker_config`
+- Rework block breaking prevention
