@@ -14,6 +14,8 @@ BreakBlocker is a relatively simple, and customizable mod. This wiki will go thr
 
 [Key Binds](https://github.com/fishcute/BreakBlocker/wiki#keybinds)
 
+[Upcoming Features](https://github.com/fishcute/BreakBlocker/wiki#upcoming-features)
+
 ***
 
 # Examples
