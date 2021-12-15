@@ -90,7 +90,7 @@ Default: `9`
 
 ![pickaxe](https://i.imgur.com/ZAUtK7J.png)
 
-- `alert`: Solid circle with an exclamation mark. Has the best visibility out of all the other icons.
+- `alert`: Solid circle with an exclamation mark.
 
 ![alert](https://i.imgur.com/BWHyR2s.png)
 
